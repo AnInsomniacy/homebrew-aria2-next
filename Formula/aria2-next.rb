@@ -1,7 +1,7 @@
 class Aria2Next < Formula
   desc "Download engine with aria2's command-line and JSON-RPC interface"
   homepage "https://github.com/AnInsomniacy/aria2-next"
-  version "3.1.4"
+  version "3.1.5"
   license "GPL-2.0-only"
 
   livecheck do
@@ -12,22 +12,22 @@ class Aria2Next < Formula
   on_macos do
     on_arm do
       url "https://github.com/AnInsomniacy/aria2-next/releases/download/v#{version}/aria2-next-#{version}-macos-arm64"
-      sha256 "d51fd5b603f72c2e57873e52f4966cd84d706ae58c4b68034945d245a7fb87ac"
+      sha256 "df0b332608e27d998bc0b4be3dbd1e41d62cd141d4a446d24ccd156e39e94bca"
     end
     on_intel do
       url "https://github.com/AnInsomniacy/aria2-next/releases/download/v#{version}/aria2-next-#{version}-macos-x86_64"
-      sha256 "7214ba497e2245c7765f6dccf01761bd502db08cf0513c6f875aeaa72e1fcc8b"
+      sha256 "7a485afb828acdf2f5f71c01ece36438ca3ed9b9107e30ad279a4ce94171a4c4"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/AnInsomniacy/aria2-next/releases/download/v#{version}/aria2-next-#{version}-linux-aarch64"
-      sha256 "5080c17f942c1c2cc044a537e57f22fb127335182cf7d78210e557483f06a02d"
+      sha256 "726910b2a0d40579e47bbdfb3223d29d2d64c15c0f41fa6cd1eca28eaa779416"
     end
     on_intel do
       url "https://github.com/AnInsomniacy/aria2-next/releases/download/v#{version}/aria2-next-#{version}-linux-x86_64"
-      sha256 "c2d3ea44fb383e027e954aea7687a3c07be883dae21211d746a32063364d270a"
+      sha256 "628dc97a0b467e108050e8a454b88ec9e94014605bbc1145a458a9a2de64f119"
     end
   end
 
